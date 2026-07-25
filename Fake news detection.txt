@@ -1,0 +1,9 @@
+Fake news detection (in cmd)
+1. pip install flask scikit-learn pandas (files will install)
+2.D:
+  cd personal
+  cd "Projects on AI"
+  cd "fake-news-projects"(D:\personal\Projects on AI\fake-news-projects)
+3.dir
+4.python app.py
+5.http://127.0.0.1:5000/
